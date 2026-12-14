@@ -1,0 +1,13 @@
+# Python 3.13. For GPU, install torch/torchvision from https://pytorch.org first (we used the CUDA 12.8 build).
+torch==2.11.0
+torchvision==0.26.0
+numpy==2.3.2
+byzfl==0.0.11
+pandas==2.3.3
+pyarrow==24.0.0
+pillow==11.3.0
+matplotlib==3.10.5
+huggingface_hub==1.33.0
+# only for rebuilding the slides / report documents
+python-pptx
+python-docx
